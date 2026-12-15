@@ -47,8 +47,8 @@
 
 # !/exercise_13/solution_13_summary_zhang.pdf
 
-# Mock exam: uncomment when releasing (planned after all exercises).
-# !/mock_exam/*.pdf
+# Mock exam: the paper is handed out in person and the solution is shown in the
+# sessions; neither is ever published here (only mock_exam/README.md).
 
 # macOS junk anywhere
 .DS_Store

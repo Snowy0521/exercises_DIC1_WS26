@@ -23,7 +23,7 @@ This repository contains my **personal** solution summaries for the DIC1 exercis
 ```
 exercise_01/  …  exercise_13/   one folder per exercise
     solution_xx_summary_zhang.pdf   my solution summary (published after the session)
-mock_exam/                          mock exam (published after the last exercise)
+mock_exam/                          mock exam info (paper handed out in person, not uploaded)
 ```
 
 ---
@@ -37,13 +37,11 @@ One solution is published **every Wednesday right after the exercise session (12
 
 ## Mock Exam
 
-The mock exam uses the **real exam from 2025**.
+The mock exam uses the **real exam from WS 25/26**.
 
-- **Release:** currently planned for after all exercise sessions have finished. The date may still change.
-- **Format:** you take it on your own, under real exam conditions:
-  - 90 minutes
-  - no phones or other electronic devices
-- **Discussion:** I will go through the mock exam in the exercise session of the following week.
+- **Release:** for organisational reasons, the exam paper will be printed and handed out in person right after the Exercise 09 session (Wednesday, 16 Dec 2026). It will **not** be uploaded to this repository.
+- **Discussion:** the tasks will be discussed across Exercises 10 to 13, after the Christmas break.
+- **Solutions:** the solutions are presented only in the exercise sessions and will **not** be uploaded.
 
 ---
 
